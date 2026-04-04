@@ -398,6 +398,8 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification, get_
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support, classification_report
 from tqdm import tqdm
 
+import utils.transport
+import utils.session
 MODEL_NAME = "distilbert-base-uncased"
 NUM_LABELS = 3
 MAX_LENGTH = 256
